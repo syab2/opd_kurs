@@ -1,0 +1,11 @@
+github.com/golang-jwt/jwt/v5 v5.2.1 h1:qlj+4Qmk4tyHclS+PCnV9YYg/55w7C9QUZrLsJ1huGk=
+github.com/golang-jwt/jwt/v5 v5.2.1/go.mod h1:pqrtFR0X4osieyHYxtmOUWsAWrfe1Q5UVIyoH402zdk=
+github.com/jackc/pgx/v5 v5.6.0 h1:7tn4Q9LZCsB3atIWgA+JyI1v0ffI942LtibiREfiGLU=
+github.com/jackc/pgx/v5 v5.6.0/go.mod h1:SBHfpPY7VI5EsMkTEvkTNo5qdlU90un7UzzP8wq0wX0=
+github.com/joho/godotenv v1.5.1 h1:7c418QYfY0IlVrceRgalA3o+Vybo7tyV4g5ZpeME9Z8=
+github.com/joho/godotenv v1.5.1/go.mod h1:f4LDr5Voq0i2KygHs9O4QPpHgivZ7rYFW0Eo4QcPM7o=
+github.com/julienschmidt/httprouter v1.3.0 h1:6D6nB7naGhmo0iTiFiK7NnjCjXcQJYfM7cNwwoTxYh0=
+github.com/julienschmidt/httprouter v1.3.0/go.mod h1:g4xzqM36rH0/X0XorA7UlRgtj84O3wZpghrdobluZJY=
+golang.org/x/crypto v0.27.0 h1:GXm2NjJrPaivFNwgvtmztvZqAKZUx02H5smiwe7j31Y=
+golang.org/x/crypto v0.27.0/go.mod h1:Cl2FJJKG1ZSXPh5oTaHKlYPqlr5kFyqa0DUqjF3qSkk=
+

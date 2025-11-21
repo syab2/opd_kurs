@@ -1,0 +1,13 @@
+db_data/
+node_modules/
+dist/
+.DS_Store
+*.log
+backend/bin/
+backend/tmp/
+frontend/node_modules/
+frontend/dist/
+*.env
+
+
+
